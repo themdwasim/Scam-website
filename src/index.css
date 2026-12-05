@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    font-family: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system,
+      BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+    scroll-behavior: smooth;
+  }
+
+  html[data-text-size="large"] {
+    font-size: 20px;
+  }
+
+  html[data-text-size="xlarge"] {
+    font-size: 22px;
+  }
+
+  body {
+    font-size: 1rem;
+    background-color: #f8fafc;
+    color: #0f172a;
+    overflow-x: hidden;
+  }
+
+  html.high-contrast body {
+    background-color: #ffffff;
+    color: #000000;
+  }
+
+  html.high-contrast .border-slate-200,
+  html.high-contrast .border-slate-300 {
+    border-color: #000000 !important;
+    border-width: 2px;
+  }
+
+  html.high-contrast .text-slate-600,
+  html.high-contrast .text-slate-700,
+  html.high-contrast .text-slate-800 {
+    color: #000000 !important;
+  }
+
+  html.high-contrast .bg-slate-50 {
+    background-color: #ffffff !important;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 3px solid #1d4ed8;
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  header,
+  footer,
+  .no-print {
+    display: none !important;
+  }
+
+  body {
+    background-color: #ffffff !important;
+    color: #000000 !important;
+  }
+}

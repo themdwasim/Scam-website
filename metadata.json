@@ -1,0 +1,8 @@
+{
+  "name": "Fraud Shield",
+  "description": "Spot digital arrest scams in seconds. Check scary calls or messages privately, see clear warning signs, and know what to do next.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
